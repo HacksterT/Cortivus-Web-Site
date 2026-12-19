@@ -3,7 +3,7 @@
   "name": "Ambient Listening",
   "description": "Structured registry for ambient AI listening technology in clinical and educational settings. Covers failure modes, success modes, enabling conditions, and mitigations drawn from peer-reviewed literature.",
   "auto_managed": true,
-  "last_run": "2026-12-12T10:30:06Z",
+  "last_run": "2026-12-19T10:30:04Z",
   "source_list": [],
   "items": [
     {
